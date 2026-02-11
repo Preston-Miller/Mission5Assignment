@@ -1,0 +1,41 @@
+﻿@{
+    // This sets the title that appears on the browser tab
+    ViewData["Title"] = "My Hobby: Golf";
+}
+
+<div class="container">
+    <!-- Introduction Section -->
+    <p>
+        Welcome! This page is dedicated to my passion for Golf. 
+        I first started this hobby when I was 10 years old with my Dad taking me to hit balls at the range.
+    </p>
+
+    <p>
+        One of the reasons I love Golf is because I can never quite hit the ball straight. 
+        It allows me to pay money to feel frustrated.
+    </p>
+
+    <!-- Hobby Images -->
+    <div class="row">
+        <div class="col">
+            <!-- Ensure these images are in your wwwroot/images folder -->
+            <img src="/images/frustrated_golf_1.jpeg" alt="Frustrated Golfer 1" style="max-width: 400px;" />
+        </div>
+        
+        <br/>
+        
+        <div class="col">
+            <img src="/images/frustrated_golf_2.jpeg" alt="Frustrated Golfer 2" style="max-width: 400px;" />
+        </div>
+    </div>
+
+    <p>
+        In the future, I hope to [Future Hobby Goals...]. 
+        If you want to learn more or hire me as a tutor, check out the calculator below!
+    </p>
+
+    <!-- Navigation to the second page -->
+    <div class="mt-4">
+        <a class="btn btn-primary" href="/Home/Calculator">Go to Tutoring Calculator</a>
+    </div>
+</div>
